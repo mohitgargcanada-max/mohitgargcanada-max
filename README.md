@@ -14,7 +14,7 @@ I work with Claude Code and Codex to break down problems, build tools, and check
 
 <a href="https://github.com/mohitgargcanada-max/mohit-markitdown-dashboard-gpu"><img src="./tiles/markdown.svg" width="49%" alt="MarkItDown GPU — Documents to Markdown"></a> <a href="https://github.com/mohitgargcanada-max/wcap-whisper"><img src="./tiles/wcap.svg" width="49%" alt="WCap Whisper — Screen recording &amp; text"></a>
 
-<a href="https://github.com/mohitgargcanada-max/reelsmith"><img src="./tiles/reels.svg" width="49%" alt="Reelsmith — Narrated product videos"></a> <a href="https://github.com/mohitgargcanada-max/Dishcovery"><img src="./tiles/dish.svg" width="49%" alt="Dishcovery — Recipe discovery &amp; sharing"></a>
+<a href="https://github.com/mohitgargcanada-max/reelsmith"><img src="./tiles/reels.svg" width="49%" alt="Reelsmith — Voice cloning &amp; content creation"></a> <a href="https://github.com/mohitgargcanada-max/Dishcovery"><img src="./tiles/dish.svg" width="49%" alt="Dishcovery — Recipe discovery &amp; sharing"></a>
 
 🔒 **I develop the current versions of MEL and CRISP privately.** The public editions above show the original ideas and earlier implementations.
 
@@ -127,7 +127,7 @@ I wanted to ask Claude about a message without switching between inboxes. This l
 ### 🟧 Creative tools and presentations
 
 **[Reelsmith](https://github.com/mohitgargcanada-max/reelsmith)**  
-For Makerz & Marvelz, I built a local studio that takes a script, product photos, and clips and turns them into a narrated vertical video with captions. A batch mode handles a folder of jobs with the same settings.
+I built Reelsmith for Makerz & Marvelz as a local voice cloning and content creation studio. A short voice sample lets me narrate new scripts in the same voice without recording each one. I can use the narration on its own or pair it with product photos, clips, and captions to create Instagram Reels. Voice generation runs locally on a CPU.
 
 <sub>FastAPI · Uvicorn · Chatterbox · PyTorch · FFmpeg · OpenRouter</sub>
 
