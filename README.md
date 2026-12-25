@@ -12,6 +12,14 @@ I came to software from **operations, presales, and sales**. I like figuring out
 
 My projects range from helping business owners understand their online presence to turning product photos into [captioned videos](https://github.com/mohitgargcanada-max/reelsmith) and researching investments.
 
+<a href="https://github.com/mohitgargcanada-max/mohit-engineering-loop-public"><img src="./tiles/mel.svg" width="49%" alt="MEL — Plan, build &amp; verify, earlier public edition"></a> <a href="https://github.com/mohitgargcanada-max/crisp-public"><img src="./tiles/crisp.svg" width="49%" alt="CRISP — Project memory &amp; context, earlier public edition"></a>
+
+<a href="https://github.com/mohitgargcanada-max/mohit-markitdown-dashboard-gpu"><img src="./tiles/markdown.svg" width="49%" alt="MarkItDown GPU — Documents to Markdown"></a> <a href="https://github.com/mohitgargcanada-max/wcap-whisper"><img src="./tiles/wcap.svg" width="49%" alt="WCap Whisper — Screen recording &amp; text"></a>
+
+<a href="https://github.com/mohitgargcanada-max/reelsmith"><img src="./tiles/reels.svg" width="49%" alt="Reelsmith — Narrated product videos"></a> <a href="https://github.com/mohitgargcanada-max/Dishcovery"><img src="./tiles/dish.svg" width="49%" alt="Dishcovery — Recipe discovery &amp; sharing"></a>
+
+🔒 **I develop the current versions of MEL and CRISP privately.** The public editions above show the original ideas and earlier implementations.
+
 [See the recording toolbar](#recording-toolbar) · [View the CRISP diagram](#crisp-diagram) · [See the product demo](#product-demo)
 
 ## ScaleQor
@@ -48,20 +56,20 @@ I break a problem into steps and use AI to question my assumptions before I buil
 
 When I build with AI, I want to be able to answer three questions a week later. **What did I ask for? What changed? How do I know it works?**
 
-That’s the idea behind [Mohit Engineering Loop](https://github.com/mohitgargcanada-max/mohit-engineering-loop-public). A small fix gets a focused test and review. For higher-risk work, Claude Code and Codex review each other’s plans and changes. I decide what counts as evidence for each requirement. Chase AI’s Claudex Loop inspired the cross-review approach.
+That’s the idea behind Mohit Engineering Loop. A small fix gets a focused test and review. For higher-risk work, Claude Code and Codex review each other’s plans and changes. I decide what counts as evidence for each requirement. Chase AI’s Claudex Loop inspired the cross-review approach.
 
 **An example** · For [WCap Whisper](https://github.com/mohitgargcanada-max/wcap-whisper), a pause button is only part of the job. I want to check that the final video plays as one file, skips the break, and comes with a searchable transcript. Those are the checks I can define before writing any code.
 
-[Read the public validation record](https://github.com/mohitgargcanada-max/mohit-engineering-loop-public/blob/main/docs/VALIDATION.md) · [Explore CRISP](https://github.com/mohitgargcanada-max/crisp-public)
+[Earlier MEL validation record](https://github.com/mohitgargcanada-max/mohit-engineering-loop-public/blob/main/docs/VALIDATION.md) · [Earlier CRISP release](https://github.com/mohitgargcanada-max/crisp-public)
 
 ### 🟪 How the tools fit together
 
-My goal is to keep the reasoning, the work, and the review connected across sessions. MEL organizes the work. CRISP helps the next session pick it up. I’m developing the supporting tools separately so each can be useful on its own.
+My goal is to keep the reasoning, the work, and the review connected across sessions. MEL defines what needs to be checked. CRISP keeps the decisions, test results, and open questions together so I can pick up the work in a fresh session. I’m developing the supporting tools separately so each can be useful on its own.
 
 | Tool | What it helps me do | Availability |
 | --- | --- | --- |
-| [MEL](https://github.com/mohitgargcanada-max/mohit-engineering-loop-public) | Plan a change, assign the work, and check the evidence before accepting it. | Public edition · Private development |
-| [CRISP](https://github.com/mohitgargcanada-max/crisp-public) | Keep the relevant context, shorten long logs, and carry forward decisions and open issues. | Public edition · Private development |
+| **MEL** | Plan a change, assign the work, and check the evidence before accepting it. | 🔒 Current version private |
+| **CRISP** | Keep the relevant context, shorten long logs, and carry forward decisions and open issues. | 🔒 Current version private |
 | Skill Doctor | Check AI skills for issues and flag anything that still needs a human look. | 🔒 Private prototype |
 | Engineering Dashboard | See review and diagnostic reports together, including which checks are missing or out of date. | 🔒 Private prototype |
 | Security Audit | Review what a skill can access and flag risks before I trust it with a project. | Planned capability |

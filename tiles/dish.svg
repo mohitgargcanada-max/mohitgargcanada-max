@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="188" viewBox="0 0 600 188" role="img" aria-labelledby="t">
+<title id="t">Dishcovery — Recipe discovery &amp; sharing</title>
+<defs><linearGradient id="g" x2="1" y2=".4"><stop stop-color="#532115"/><stop offset="1" stop-color="#af4514"/></linearGradient><clipPath id="b"><rect width="600" height="188" rx="22"/></clipPath></defs>
+<g clip-path="url(#b)">
+<rect width="600" height="188" fill="url(#g)"/>
+<g fill="none" stroke="#ffda83"><circle cx="503" cy="94" r="82" opacity=".32"/><circle cx="503" cy="94" r="98" opacity=".21"/><circle cx="503" cy="94" r="114" opacity=".14"/></g>
+<g transform="translate(439 34)" color="#ffda83" stroke="currentColor" stroke-width="6" stroke-linejoin="round" stroke-linecap="round" fill="none"><path d="M15 63h98a50 50 0 0 1-98 0zM45 105h38M43 49c-17-17 12-20 0-32M65 49c-17-17 12-20 0-36M87 49c-17-17 12-20 0-32"/></g>
+<g font-family="Arial, Helvetica, sans-serif" fill="#fff">
+<text x="30" y="43" fill="#ffda83" font-size="20" font-weight="700" letter-spacing="2">PUBLIC PROJECT ↗</text>
+<text x="28" y="105" font-weight="700" font-size="46" letter-spacing="-1">Dishcovery</text>
+<text x="30" y="151" font-size="28">Recipe discovery &amp; sharing</text></g></g></svg>
