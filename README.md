@@ -12,6 +12,8 @@ I came to software from **operations, presales, and sales**. I like figuring out
 
 My projects range from helping business owners understand their online presence to turning product photos into [captioned videos](https://github.com/mohitgargcanada-max/reelsmith) and researching investments.
 
+[See the recording toolbar](#recording-toolbar) · [View the CRISP diagram](#crisp-diagram) · [See the product demo](#product-demo)
+
 ## ScaleQor
 
 🟠 **Business growth** · [Visit ScaleQor.com ↗](https://scaleqor.com/)
@@ -80,6 +82,16 @@ I keep three kinds of information separate so I can find a decision without sear
 
 </details>
 
+<a name="crisp-diagram"></a>
+<details>
+<summary><strong>View the early CRISP workflow diagram</strong></summary>
+
+This diagram shows the Token Efficient Agent Kit, an earlier version of my work on memory and context management.
+
+[![Early workflow connecting Claude Code, Codex, terminal output, and project memory](https://raw.githubusercontent.com/mohitgargcanada-max/crisp-public/main/engine/docs/automation-infographic.svg)](https://github.com/mohitgargcanada-max/crisp-public/blob/main/engine/docs/automation-infographic.svg)
+
+</details>
+
 ## Public projects
 
 These range from a small Gmail connector with read-only mail access to Dishcovery, a full web app with several backend functions. Most of my desktop tools run locally, including transcription and video rendering.
@@ -93,8 +105,12 @@ I built a dashboard around Microsoft’s MarkItDown to process whole folders, pr
 
 <sub>Microsoft MarkItDown · Flask · PyMuPDF · Tesseract OCR · faster-whisper · FFmpeg · Ollama</sub>
 
+<a name="recording-toolbar"></a>
+
 **[WCap Whisper](https://github.com/mohitgargcanada-max/wcap-whisper)**  
 A recording is more useful when you can find the moment you need. I built controls around Mārtiņš Možeiko’s Wcap so I can pause, resume, and save one video alongside a searchable, timestamped transcript.
+
+[![WCap Whisper floating toolbar with recording, pause, stop, and folder controls](https://raw.githubusercontent.com/mohitgargcanada-max/wcap-whisper/main/docs/toolbar.png)](https://github.com/mohitgargcanada-max/wcap-whisper#record-a-meeting)
 
 <sub>Windows · Python · Tkinter · PyAudioWPatch · faster-whisper · FFmpeg</sub>
 
@@ -117,8 +133,16 @@ For Makerz & Marvelz, I built a local studio that takes a script, product photos
 
 <sub>FastAPI · Uvicorn · Chatterbox · PyTorch · FFmpeg · OpenRouter</sub>
 
+<a name="product-demo"></a>
+
 **[Brag Longer](https://github.com/mohitgargcanada-max/brag-longer)**  
 I adapted Shunit Haviv Hakimi’s Brag workflow for longer product walkthroughs. It breaks a film into chapters so I can review the narration, captions, and screen recordings and revise one section at a time.
+
+<a href="https://github.com/mohitgargcanada-max/brag-longer/releases/download/demo-v1/A-Clearer-Day-v1-captioned.mp4"><img src="https://raw.githubusercontent.com/mohitgargcanada-max/brag-longer/main/examples/a-clearer-day/poster.png" width="520" alt="A Clearer Day, a three-minute product walkthrough made with Brag Longer"></a>
+
+**[A Clearer Day · Captioned demo (MP4, 3 min)](https://github.com/mohitgargcanada-max/brag-longer/releases/download/demo-v1/A-Clearer-Day-v1-captioned.mp4)** · [See how the film was made](https://github.com/mohitgargcanada-max/brag-longer/tree/main/examples/a-clearer-day)
+
+I used a fictional task planner to demonstrate the full video workflow, from screen captures to a narrated walkthrough.
 
 <sub>Python · Node.js · Playwright · Kokoro · FFmpeg · HTML · CSS</sub>
 
