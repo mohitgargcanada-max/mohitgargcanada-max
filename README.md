@@ -6,29 +6,27 @@
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-B54C29?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-16665D?style=flat-square) ![Python](https://img.shields.io/badge/Python-285D95?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-845900?style=flat-square) ![React](https://img.shields.io/badge/React-11677F?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-24734D?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-6946A4?style=flat-square)
 
-[My process](#my-process) · [Aurora Gateway](#aurora-gateway) · [Public projects](#public-projects) · [Skills and tools](#skills-and-tools)
+[Aurora Gateway](#aurora-gateway) · [My process](#my-process) · [Public projects](#public-projects) · [Skills and tools](#skills-and-tools)
 
 </div>
 
 I worked in **operations, presales, and sales** before I started building software. I came to this without a coding background or professional software development experience. I’m learning by building tools I can use, with help from Claude Code and Codex.
+
+## Aurora Gateway
+
+🔒 **Private project** · Investment research
+
+Aurora is the main project I’m building. When I revisit a company after earnings, I want to know what changed, whether my original reasons for investing still hold, and what evidence would change my mind.
+
+**What guides the research** · Aurora starts with the numbers. I use quantitative analysis, investment principles, and predefined trading rules to evaluate an idea. AI plays a supporting role in the research, and the investment decision stays with me.
+
+**Engineering scale** · A December 11, 2026 development snapshot includes close to a million lines across source and test files, with thousands of commits in its history.
 
 ## My process
 
 Sales taught me to listen for what someone is trying to do. Presales taught me to ask what a useful solution would look like. Operations taught me to walk through the work and see where people lose time.
 
 I break the problem into simple steps, then use AI to question my assumptions and plan the first version. I decide how I’ll test it before we start writing code. Once it works, I try it in my own routine and see what still feels awkward.
-
-## Aurora Gateway
-
-🔒 **Private project** · Investment research
-
-When I revisit a company after earnings, I want to see what changed, how its peers are doing, and which sources support the numbers. I’m building Aurora to bring those questions into one research workspace.
-
-It connects market data, company profiles, earnings analysis, sector comparisons, and screening tools. A big part of the work is deciding what to do when data is missing, stale, or inconsistent across sources.
-
-**Engineering scale** · A December 11, 2026 development snapshot includes close to a million lines across source and test files, with thousands of commits in its history.
-
-<sub>Python · pandas · NumPy · Flask · Jinja2 · APIs · scheduled jobs · automated testing</sub>
 
 ## Public projects
 
