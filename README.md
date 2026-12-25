@@ -1,16 +1,14 @@
 <div align="center">
 
-<img src="./mohit.svg" width="100%" alt="Mohit Garg — Independent Builder">
+<img src="./mohit.svg" width="100%" alt="Mohit Garg — Applied AI Architect">
 
-### I build websites, apps, and automation tools with AI.
+### I design AI workflows for research, automation, and creative work.
 
-**[ScaleQor](#scaleqor)**　·　**[Aurora Gateway](#aurora-gateway)**　·　**[AI engineering](#ai-engineering)**　·　**[Public projects](#public-projects)**　·　**[Skills and tools](#skills-and-tools)**
+**[ScaleQor](#scaleqor)**　·　**[Aurora Gateway](#aurora-gateway)**　·　**[AI orchestration](#ai-orchestration)**　·　**[Public projects](#public-projects)**　·　**[Skills and tools](#skills-and-tools)**
 
 </div>
 
-I came to software from **operations, presales, and sales**. I like figuring out where people lose time and what would make their work easier. I build independently, using Claude Code and Codex to plan, write code, and test my ideas.
-
-My projects range from helping business owners understand their online presence to turning product photos into [captioned videos](https://github.com/mohitgargcanada-max/reelsmith) and researching investments.
+I work with Claude Code and Codex to break down problems, build tools, and check the results. I’m especially interested in how AI assistants share context, review each other’s work, and pick up where a previous session left off.
 
 <a href="https://github.com/mohitgargcanada-max/mohit-engineering-loop-public"><img src="./tiles/mel.svg" width="49%" alt="MEL — Plan, build &amp; verify, earlier public edition"></a> <a href="https://github.com/mohitgargcanada-max/crisp-public"><img src="./tiles/crisp.svg" width="49%" alt="CRISP — Project memory &amp; context, earlier public edition"></a>
 
@@ -26,8 +24,6 @@ My projects range from helping business owners understand their online presence 
 
 🟠 **Business growth** · [Visit ScaleQor.com ↗](https://scaleqor.com/)
 
-I built ScaleQor.com around a question from my presales days. *How well do we understand a business before we recommend anything?*
-
 ScaleQor brings together information from a company’s website, listings, and customer reviews. The owner can correct the business profile before using it to explore leads and growth opportunities.
 
 > 🟢 **Ready for a demo.** I’m adding features based on requests and feedback from users.
@@ -38,25 +34,19 @@ ScaleQor brings together information from a company’s website, listings, and c
 
 I’m building Aurora Gateway independently to help me revisit my investment decisions after each earnings report. I look for evidence that could challenge my original thinking.
 
-**Engineering scale** · By December 11, 2026, Aurora had grown to nearly a million lines across source and test files, with thousands of commits in its history.
+**Project scale** · By December 11, 2026, Aurora had grown to nearly a million lines across source and test files, with thousands of commits in its history.
 
 **Investment approach** · I use quantitative analysis, investment principles, and predefined trading rules to evaluate an idea. AI supports the research. I make the investment decisions.
 
 > 🟣 **In development.** I’ve had several rounds of exploratory discussions with potential collaborators in wealth management.
 
-## My process
+## AI orchestration
 
-I came to software development without a coding background. Sales taught me to listen for what someone is trying to do. Presales taught me to ask what a useful solution would look like. Operations taught me to walk through the work and see where people lose time.
-
-I break a problem into steps and use AI to question my assumptions before I build. Then I try the first version in my own routine and see what still feels awkward.
-
-## AI engineering
-
-### 🟦 Mohit Engineering Loop (MEL)
+### 🟦 MEL · Planning and cross-review
 
 When I build with AI, I want to be able to answer three questions a week later. **What did I ask for? What changed? How do I know it works?**
 
-That’s the idea behind Mohit Engineering Loop. A small fix gets a focused test and review. For higher-risk work, Claude Code and Codex review each other’s plans and changes. I decide what counts as evidence for each requirement. Chase AI’s Claudex Loop inspired the cross-review approach.
+That’s the idea behind MEL. A small fix gets a focused test and review. For higher-risk work, Claude Code and Codex review each other’s plans and changes. I decide what counts as evidence for each requirement. Chase AI’s Claudex Loop inspired the cross-review approach.
 
 **An example** · For [WCap Whisper](https://github.com/mohitgargcanada-max/wcap-whisper), a pause button is only part of the job. I want to check that the final video plays as one file, skips the break, and comes with a searchable transcript. Those are the checks I can define before writing any code.
 
@@ -71,7 +61,7 @@ My goal is to keep the reasoning, the work, and the review connected across sess
 | **MEL** | Plan a change, assign the work, and check the evidence before accepting it. | 🔒 Current version private |
 | **CRISP** | Keep the relevant context, shorten long logs, and carry forward decisions and open issues. | 🔒 Current version private |
 | Skill Doctor | Check AI skills for issues and flag anything that still needs a human look. | 🔒 Private prototype |
-| Engineering Dashboard | See review and diagnostic reports together, including which checks are missing or out of date. | 🔒 Private prototype |
+| Review dashboard | See review and diagnostic reports together, including which checks are missing or out of date. | 🔒 Private prototype |
 | Security Audit | Review what a skill can access and flag risks before I trust it with a project. | Planned capability |
 | Cloud Orchestrator | Coordinate settings, updates, and backups across machines while preserving their different roles. | 🔒 Private repository |
 
@@ -163,13 +153,11 @@ I adapted an AI workflow to turn company materials into a short pitch and a deta
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-B54C29?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-16665D?style=flat-square) ![Python](https://img.shields.io/badge/Python-285D95?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-845900?style=flat-square) ![React](https://img.shields.io/badge/React-11677F?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-24734D?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-6946A4?style=flat-square)
 
-**Web and product development** · Designing customer journeys, building interfaces, connecting services, and automating repetitive work.
+**AI orchestration** · Breaking down work, choosing which assistant handles each step, and reviewing results against clear criteria.
 
-**Working with people** · Customer discovery, requirements gathering, workflow mapping, and documentation.
+**Context and memory** · Writing reusable instructions, managing context, and carrying decisions across sessions.
 
-**Building with AI** · Breaking down tasks, writing instructions for AI assistants, connecting APIs, testing edge cases, reviewing changes, and documenting handoffs.
-
-**Investment research** · Quantitative analysis, earnings reviews, peer comparisons, and testing investment assumptions.
+**Applied AI** · Document extraction, speech recognition, image interpretation, and connecting assistants to other tools through MCP.
 
 <details>
 <summary><strong>More tools and techniques across my projects</strong></summary>
