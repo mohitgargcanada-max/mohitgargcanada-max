@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="./mohit.svg" width="100%" alt="Mohit Garg — Applied AI Architect">
+<img src="./mohit.svg" width="100%" alt="Mohit Garg — AI Orchestrator">
 
 ### I build AI tools for research, business decisions and creative work.
 
-[LinkedIn](https://www.linkedin.com/in/mohit-garg-488b589/)　·　Canada　·　[How I check AI](#how-i-check-ai)　·　[Projects](#public-projects)　·　[Skills](#skills-and-tools)
+[LinkedIn](https://www.linkedin.com/in/mohit-garg-488b589/)　·　Canada　·　[How I check AI](#how-i-check-ai)　·　[Projects](#public-projects)　·　[Web design](#web-design)　·　[Skills](#skills-and-tools)
 
 </div>
 
@@ -69,6 +69,14 @@ I keep three kinds of information separate so I can find a decision without sear
 | **crisp-transcripts** | 🔒 Private encrypted archive | The original conversations, so I can revisit the reasoning behind a decision when the notes aren’t enough. |
 
 </details>
+
+## Web design
+
+**[Makerz & Marvelz ↗](https://makerznmarvelz.ca/)** · E-commerce storefront
+
+I designed this website for a Canadian gifting business. Some shoppers know the occasion but haven’t chosen a gift. Others need a custom order for an entire team. I gave each a clear starting point with occasion-based browsing, corporate gifting and custom bulk orders.
+
+<a href="https://makerznmarvelz.ca/"><img src="./tiles/makerz-marvelz.png" width="100%" alt="Makerz and Marvelz storefront with occasion-based navigation, candle bouquets and corporate gifting"></a>
 
 ## Selected work
 
