@@ -2,29 +2,25 @@
 
 # Mohit Garg
 
-**I build tools for the parts of my day that could be simpler.**
-
-![Claude Code](https://img.shields.io/badge/Claude_Code-B54C29?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-16665D?style=flat-square) ![Python](https://img.shields.io/badge/Python-285D95?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-845900?style=flat-square) ![React](https://img.shields.io/badge/React-11677F?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-24734D?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-6946A4?style=flat-square)
-
-[Aurora Gateway](#aurora-gateway) · [My process](#my-process) · [Public projects](#public-projects) · [Skills and tools](#skills-and-tools)
+**I build investment research software independently, with AI as my coding partner.**
 
 </div>
 
-I worked in **operations, presales, and sales** before I started building software. I came to this without a coding background or professional software development experience. I’m learning by building tools I can use, with help from Claude Code and Codex.
+**What evidence would change my mind?** That question shapes how I invest and how I build. When I study a company, I look for numbers that challenge my investment thesis. When I build software, I design tests around the ways it might fail.
 
 ## Aurora Gateway
 
 🔒 **Private project** · Investment research
 
-Aurora is the main project I’m building. When I revisit a company after earnings, I want to know what changed, whether my original reasons for investing still hold, and what evidence would change my mind.
+I’m the solo builder behind Aurora Gateway. I use Claude Code and Codex to challenge my plans, write code, and review each other’s changes. I set the requirements, design the checks, and decide what’s ready to use.
 
-**What guides the research** · Aurora starts with the numbers. I use quantitative analysis, investment principles, and predefined trading rules to evaluate an idea. AI plays a supporting role in the research, and the investment decision stays with me.
+**Engineering scale** · By December 11, 2026, Aurora had grown to nearly a million lines across source and test files, with thousands of commits in its history.
 
-**Engineering scale** · A December 11, 2026 development snapshot includes close to a million lines across source and test files, with thousands of commits in its history.
+**Investment approach** · After earnings, I ask whether the results still support my reasons for owning a company. Quantitative analysis, investment principles, and predefined trading rules guide that assessment. AI supports the research. I make the investment decisions.
 
 ## My process
 
-Sales taught me to listen for what someone is trying to do. Presales taught me to ask what a useful solution would look like. Operations taught me to walk through the work and see where people lose time.
+I came to software development without a coding background. Sales taught me to listen for what someone is trying to do. Presales taught me to ask what a useful solution would look like. Operations taught me to walk through the work and see where people lose time.
 
 I break the problem into simple steps, then use AI to question my assumptions and plan the first version. I decide how I’ll test it before we start writing code. Once it works, I try it in my own routine and see what still feels awkward.
 
@@ -86,6 +82,10 @@ I adapted an AI workflow to turn company materials into a short pitch and a deta
 <sub>PowerPoint · PptxGenJS · python-pptx · Pillow · PyMuPDF · LibreOffice</sub>
 
 ## Skills and tools
+
+![Claude Code](https://img.shields.io/badge/Claude_Code-B54C29?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-16665D?style=flat-square) ![Python](https://img.shields.io/badge/Python-285D95?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-845900?style=flat-square) ![React](https://img.shields.io/badge/React-11677F?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-24734D?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-6946A4?style=flat-square)
+
+**Investment research** · Quantitative analysis, earnings reviews, peer comparisons, and testing investment assumptions.
 
 **Working with people** · Customer discovery, requirements gathering, workflow mapping, and documentation.
 
