@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1440" height="380" viewBox="0 0 1440 380" role="img" aria-labelledby="title">
-<title id="title">Mohit Garg — Applied AI Architect</title>
+<title id="title">Mohit Garg — AI Orchestrator</title>
 <defs>
 <linearGradient id="sky" x2="1" y2=".24"><stop stop-color="#040d21"/><stop offset=".44" stop-color="#101038"/><stop offset=".76" stop-color="#6332a0"/><stop offset="1" stop-color="#1265a4"/></linearGradient>
 <radialGradient id="light"><stop stop-color="#fff7bf"/><stop offset=".24" stop-color="#ffae51"/><stop offset=".45" stop-color="#fc5369"/><stop offset=".67" stop-color="#c32878" stop-opacity=".7"/><stop offset="1" stop-color="#742490" stop-opacity="0"/></radialGradient>
@@ -22,5 +22,5 @@
 <g font-family="Arial,Helvetica,sans-serif">
 <text x="71" y="201" font-size="121" font-weight="700" letter-spacing="-5" fill="#fffaf0">Mohit Garg</text>
 <path stroke="#fe8864" stroke-width="6" d="M80 270h66"/>
-<text x="168" y="280" font-size="30" font-weight="700" letter-spacing="5" fill="#82f2e3">APPLIED AI ARCHITECT</text>
+<text x="168" y="280" font-size="30" font-weight="700" letter-spacing="5" fill="#82f2e3">AI ORCHESTRATOR</text>
 </g></g></svg>
