@@ -1,22 +1,34 @@
 <div align="center">
 
-# Mohit Garg
+<img src="./mohit.svg" width="100%" alt="Mohit Garg — Independent Builder">
 
-**I build investment research software independently, with AI as my coding partner.**
+### I build websites, apps, and automation tools with AI.
+
+**[ScaleQor](https://scaleqor.com/)**　·　**[Aurora Gateway](#aurora-gateway)**　·　**[Public projects](#public-projects)**　·　**[Skills and tools](#skills-and-tools)**
 
 </div>
 
-**What evidence would change my mind?** That question shapes how I invest and how I build. When I study a company, I look for numbers that challenge my investment thesis. When I build software, I design tests around the ways it might fail.
+I came to software from **operations, presales, and sales**. I like figuring out where people lose time and what would make their work easier. I build independently, using Claude Code and Codex to plan, write code, and test my ideas.
+
+My projects range from helping business owners understand their online presence to turning product photos into [captioned videos](https://github.com/mohitgargcanada-max/reelsmith) and researching investments.
+
+## ScaleQor
+
+🟠 **Business growth** · [Visit ScaleQor.com ↗](https://scaleqor.com/)
+
+I built ScaleQor.com around a question from my presales days. *How well do we understand a business before we recommend anything?*
+
+ScaleQor brings together information from a company’s website, listings, and customer reviews. The owner can correct the business profile before using it to explore leads and growth opportunities.
 
 ## Aurora Gateway
 
 🔒 **Private project** · Investment research
 
-I’m the solo builder behind Aurora Gateway. I use Claude Code and Codex to challenge my plans, write code, and review each other’s changes. I set the requirements, design the checks, and decide what’s ready to use.
+I’m building Aurora Gateway independently to help me revisit my investment decisions after each earnings report. I look for evidence that could challenge my original thinking.
 
 **Engineering scale** · By December 11, 2026, Aurora had grown to nearly a million lines across source and test files, with thousands of commits in its history.
 
-**Investment approach** · After earnings, I ask whether the results still support my reasons for owning a company. Quantitative analysis, investment principles, and predefined trading rules guide that assessment. AI supports the research. I make the investment decisions.
+**Investment approach** · I use quantitative analysis, investment principles, and predefined trading rules to evaluate an idea. AI supports the research. I make the investment decisions.
 
 ## My process
 
@@ -85,11 +97,13 @@ I adapted an AI workflow to turn company materials into a short pitch and a deta
 
 ![Claude Code](https://img.shields.io/badge/Claude_Code-B54C29?style=flat-square) ![Codex](https://img.shields.io/badge/Codex-16665D?style=flat-square) ![Python](https://img.shields.io/badge/Python-285D95?style=flat-square) ![JavaScript](https://img.shields.io/badge/JavaScript-845900?style=flat-square) ![React](https://img.shields.io/badge/React-11677F?style=flat-square) ![Supabase](https://img.shields.io/badge/Supabase-24734D?style=flat-square) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-6946A4?style=flat-square)
 
-**Investment research** · Quantitative analysis, earnings reviews, peer comparisons, and testing investment assumptions.
+**Web and product development** · Designing customer journeys, building interfaces, connecting services, and automating repetitive work.
 
 **Working with people** · Customer discovery, requirements gathering, workflow mapping, and documentation.
 
 **Building with AI** · Breaking down tasks, writing instructions for AI assistants, connecting APIs, testing edge cases, reviewing changes, and documenting handoffs.
+
+**Investment research** · Quantitative analysis, earnings reviews, peer comparisons, and testing investment assumptions.
 
 <details>
 <summary><strong>More tools and techniques across my projects</strong></summary>
