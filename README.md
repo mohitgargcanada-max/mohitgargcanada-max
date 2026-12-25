@@ -4,7 +4,7 @@
 
 ### I build websites, apps, and automation tools with AI.
 
-**[ScaleQor](#scaleqor)**　·　**[Aurora Gateway](#aurora-gateway)**　·　**[Public projects](#public-projects)**　·　**[AI engineering](#ai-engineering)**　·　**[Skills and tools](#skills-and-tools)**
+**[ScaleQor](#scaleqor)**　·　**[Aurora Gateway](#aurora-gateway)**　·　**[AI engineering](#ai-engineering)**　·　**[Public projects](#public-projects)**　·　**[Skills and tools](#skills-and-tools)**
 
 </div>
 
@@ -38,7 +38,47 @@ I’m building Aurora Gateway independently to help me revisit my investment dec
 
 I came to software development without a coding background. Sales taught me to listen for what someone is trying to do. Presales taught me to ask what a useful solution would look like. Operations taught me to walk through the work and see where people lose time.
 
-I break the problem into simple steps, then use AI to question my assumptions and plan the first version. I decide how I’ll test it before we start writing code. Once it works, I try it in my own routine and see what still feels awkward.
+I break a problem into steps and use AI to question my assumptions before I build. Then I try the first version in my own routine and see what still feels awkward.
+
+## AI engineering
+
+### 🟦 Mohit Engineering Loop (MEL)
+
+When I build with AI, I want to be able to answer three questions a week later. **What did I ask for? What changed? How do I know it works?**
+
+That’s the idea behind [Mohit Engineering Loop](https://github.com/mohitgargcanada-max/mohit-engineering-loop-public). A small fix gets a focused test and review. For higher-risk work, Claude Code and Codex review each other’s plans and changes. I decide what counts as evidence for each requirement. Chase AI’s Claudex Loop inspired the cross-review approach.
+
+**An example** · For [WCap Whisper](https://github.com/mohitgargcanada-max/wcap-whisper), a pause button is only part of the job. I want to check that the final video plays as one file, skips the break, and comes with a searchable transcript. Those are the checks I can define before writing any code.
+
+[Read the public validation record](https://github.com/mohitgargcanada-max/mohit-engineering-loop-public/blob/main/docs/VALIDATION.md) · [Explore CRISP](https://github.com/mohitgargcanada-max/crisp-public)
+
+### 🟪 How the tools fit together
+
+My goal is to keep the reasoning, the work, and the review connected across sessions. MEL organizes the work. CRISP helps the next session pick it up. I’m developing the supporting tools separately so each can be useful on its own.
+
+| Tool | What it helps me do | Availability |
+| --- | --- | --- |
+| [MEL](https://github.com/mohitgargcanada-max/mohit-engineering-loop-public) | Plan a change, assign the work, and check the evidence before accepting it. | Public edition · Private development |
+| [CRISP](https://github.com/mohitgargcanada-max/crisp-public) | Keep the relevant context, shorten long logs, and carry forward decisions and open issues. | Public edition · Private development |
+| Skill Doctor | Check AI skills for issues and flag anything that still needs a human look. | 🔒 Private prototype |
+| Engineering Dashboard | See review and diagnostic reports together, including which checks are missing or out of date. | 🔒 Private prototype |
+| Security Audit | Review what a skill can access and flag risks before I trust it with a project. | Planned capability |
+| Cloud Orchestrator | Coordinate settings, updates, and backups across machines while preserving their different roles. | 🔒 Private repository |
+
+<details>
+<summary><strong>Inside CRISP · skills, memory, and handoffs</strong></summary>
+
+CRISP brings together skills for managing context, coordinating agents, reviewing code, and evaluating AI outputs. I use RTK and Headroom to shorten tool output. Separate review steps help identify code issues and unsupported claims.
+
+I keep three kinds of information separate so I can find a decision without searching an entire conversation.
+
+| Component | Access | What I keep there |
+| --- | --- | --- |
+| **crisp-agentfiles** | 🔒 Private repository | The instructions, skills, and settings I use to set up Claude Code and Codex on a new machine. |
+| **crisp-memory** | 🔒 Private repository | Project decisions, feedback, open tasks, and handoff notes that help the next session resume work. |
+| **crisp-transcripts** | 🔒 Private encrypted archive | The original conversations, so I can revisit the reasoning behind a decision when the notes aren’t enough. |
+
+</details>
 
 ## Public projects
 
@@ -86,40 +126,6 @@ I adapted Shunit Haviv Hakimi’s Brag workflow for longer product walkthroughs.
 I adapted an AI workflow to turn company materials into a short pitch and a detailed, editable presentation. It checks claims against sources, flags missing figures, and renders slides for visual review.
 
 <sub>PowerPoint · PptxGenJS · python-pptx · Pillow · PyMuPDF · LibreOffice</sub>
-
-## AI engineering
-
-Working independently with Claude Code and Codex raised three practical questions. How do I pick up where I left off, check the work, and keep my setup consistent across machines?
-
-### 🟪 CRISP
-
-**[Public edition](https://github.com/mohitgargcanada-max/crisp-public) · 🔒 Private development repository**
-
-I built CRISP to cut down the time I spent repeating instructions and rereading long command logs. It trims tool output and helps me carry decisions, unresolved bugs, and next steps into a new session.
-
-I keep three kinds of information separate so I can find a decision without searching an entire conversation.
-
-| Component | Access | What I keep there |
-| --- | --- | --- |
-| **crisp-agentfiles** | 🔒 Private repository | The instructions, skills, and settings I use to set up Claude Code and Codex on a new machine. |
-| **crisp-memory** | 🔒 Private repository | Project decisions, feedback, open tasks, and handoff notes that help the next session resume work. |
-| **crisp-transcripts** | 🔒 Private encrypted archive | The original conversations, so I can revisit the reasoning behind a decision when the notes aren’t enough. |
-
-<sub>Claude Code · Codex · Node.js · Python · PowerShell · RTK · Headroom</sub>
-
-### 🟦 Mohit Engineering Loop (MEL)
-
-**[Public edition](https://github.com/mohitgargcanada-max/mohit-engineering-loop-public) · 🔒 Private development repository**
-
-I wanted a way to check AI-generated code against what I’d actually asked for. MEL gives small fixes a focused test and review. For higher-risk changes, I use one assistant to review the other’s plan and implementation, with evidence for each requirement. Chase AI’s Claudex Loop inspired the cross-review approach.
-
-<sub>Python · Git · GitHub CLI · Claude Code · Codex · automated testing</sub>
-
-### 🟩 Cloud Orchestrator
-
-🔒 **Private repository** · `cloud-orchestrator`
-
-When I switch machines, I want the same tools and project context without overwriting settings that belong on one machine. I built Cloud Orchestrator to compare setups, coordinate updates and backups, and keep development, staging, and production roles separate.
 
 ## Skills and tools
 
