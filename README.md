@@ -8,11 +8,11 @@
 
 </div>
 
-<img src="./tiles/aurora-gateway.svg" width="100%" alt="Aurora Gateway — Private project for investment research across global markets">
+<img src="./tiles/aurora-gateway.svg" width="100%" alt="Aurora — Private project for investment research across global markets">
 
 **After an earnings report, what would make me change my mind about an investment?**
 
-I’m building **Aurora Gateway** independently to revisit the reasons I invested and look for evidence that challenges them. [Here’s an example](#how-i-check-ai).
+I’m building **Aurora** independently to revisit the reasons I invested and look for evidence that challenges them. [Here’s an example](#how-i-check-ai).
 
 🔒 **Private** · About one million lines of Python, including tests, as of December 2026.
 
@@ -30,7 +30,7 @@ I break a problem into steps and decide what evidence would convince me each ste
 
 **A company reports strong revenue growth and record earnings. Does that make it a better investment?**
 
-In Aurora Gateway, I ask whether that growth translates into cash flow, whether margins are sustainable, how debt has changed and whether the financial evidence supports management’s explanation.
+In Aurora, I ask whether that growth translates into cash flow, whether margins are sustainable, how debt has changed and whether the financial evidence supports management’s explanation.
 
 When building Aurora, I break complex questions into measurable parts, define the financial and business rules, coordinate multiple AI assistants and independently challenge their conclusions.
 
@@ -48,7 +48,7 @@ I use AI to accelerate research, explore alternative explanations and identify i
 
 [See the recording toolbar](#recording-toolbar) · [Watch a captioned product demo](#product-demo)
 
-## AI orchestration
+## How I work as an AI Orchestrator
 
 **Mohit Engineering Loop (MEL)** helps me plan, assign and review work across AI assistants. **CRISP** carries the decisions, evidence and open questions into the next session. Chase AI’s Claudex Loop inspired the cross-review approach.
 
