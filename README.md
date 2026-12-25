@@ -4,7 +4,7 @@
 
 ### I build websites, apps, and automation tools with AI.
 
-**[ScaleQor](https://scaleqor.com/)**　·　**[Aurora Gateway](#aurora-gateway)**　·　**[Public projects](#public-projects)**　·　**[Skills and tools](#skills-and-tools)**
+**[ScaleQor](#scaleqor)**　·　**[Aurora Gateway](#aurora-gateway)**　·　**[Public projects](#public-projects)**　·　**[AI engineering](#ai-engineering)**　·　**[Skills and tools](#skills-and-tools)**
 
 </div>
 
@@ -20,6 +20,8 @@ I built ScaleQor.com around a question from my presales days. *How well do we un
 
 ScaleQor brings together information from a company’s website, listings, and customer reviews. The owner can correct the business profile before using it to explore leads and growth opportunities.
 
+> 🟢 **Ready for a demo.** I’m adding features based on requests and feedback from users.
+
 ## Aurora Gateway
 
 🔒 **Private project** · Investment research
@@ -29,6 +31,8 @@ I’m building Aurora Gateway independently to help me revisit my investment dec
 **Engineering scale** · By December 11, 2026, Aurora had grown to nearly a million lines across source and test files, with thousands of commits in its history.
 
 **Investment approach** · I use quantitative analysis, investment principles, and predefined trading rules to evaluate an idea. AI supports the research. I make the investment decisions.
+
+> 🟣 **In development.** I’ve had several rounds of exploratory discussions with potential collaborators in wealth management.
 
 ## My process
 
@@ -43,7 +47,9 @@ These range from a small Gmail connector with read-only mail access to Dishcover
 ### 🟦 Documents and recordings
 
 **[MarkItDown Dashboard](https://github.com/mohitgargcanada-max/mohit-markitdown-dashboard) · [GPU edition](https://github.com/mohitgargcanada-max/mohit-markitdown-dashboard-gpu)**  
-I wanted to convert a whole folder of documents and recordings without uploading each file. The dashboard keeps the folder structure, extracts text from PDFs, and transcribes audio and video. The GPU edition adds local chart reading and transcription on NVIDIA hardware.
+The idea came from building a “second brain” for Aurora’s research. A chart with a note in the margin could carry the point of an entire report. The free tools I tried on GitHub extracted the text, but I still had to go back to the original to make sense of images, charts, and annotations.
+
+I built a dashboard around Microsoft’s MarkItDown to process whole folders, preserve their structure, and transcribe recordings. It uses OCR for text in images and can call a vision model for difficult pages. The GPU edition adds local chart reading and transcription on NVIDIA hardware.
 
 <sub>Microsoft MarkItDown · Flask · PyMuPDF · Tesseract OCR · faster-whisper · FFmpeg · Ollama</sub>
 
@@ -64,18 +70,6 @@ I wanted to ask Claude about a message without switching between inboxes. This l
 
 <sub>JavaScript · Node.js · Model Context Protocol (MCP) · Gmail API · OAuth 2.0</sub>
 
-### 🟪 Tools for building with AI
-
-**[CRISP](https://github.com/mohitgargcanada-max/crisp-public)**  
-Long coding sessions leave a lot to catch up on. CRISP combines tools that shorten command output with notes about decisions, bugs, and unfinished work. The next session can pick up from that record.
-
-<sub>Claude Code · Codex · Node.js · Python · PowerShell · RTK · Headroom · Graphify</sub>
-
-**[Mohit Engineering Loop](https://github.com/mohitgargcanada-max/mohit-engineering-loop-public)**  
-How do I check a change when AI helped write it? I use one assistant to review another’s work against the plan. Inspired by Chase AI’s Claudex Loop, this workflow tracks who changed what, which checks ran, and what still needs review.
-
-<sub>Python · Git · GitHub CLI · Claude Code · Codex · task tracking · cross-review</sub>
-
 ### 🟧 Creative tools and presentations
 
 **[Reelsmith](https://github.com/mohitgargcanada-max/reelsmith)**  
@@ -92,6 +86,40 @@ I adapted Shunit Haviv Hakimi’s Brag workflow for longer product walkthroughs.
 I adapted an AI workflow to turn company materials into a short pitch and a detailed, editable presentation. It checks claims against sources, flags missing figures, and renders slides for visual review.
 
 <sub>PowerPoint · PptxGenJS · python-pptx · Pillow · PyMuPDF · LibreOffice</sub>
+
+## AI engineering
+
+Working independently with Claude Code and Codex raised three practical questions. How do I pick up where I left off, check the work, and keep my setup consistent across machines?
+
+### 🟪 CRISP
+
+**[Public edition](https://github.com/mohitgargcanada-max/crisp-public) · 🔒 Private development repository**
+
+I built CRISP to cut down the time I spent repeating instructions and rereading long command logs. It trims tool output and helps me carry decisions, unresolved bugs, and next steps into a new session.
+
+I keep three kinds of information separate so I can find a decision without searching an entire conversation.
+
+| Component | Access | What I keep there |
+| --- | --- | --- |
+| **crisp-agentfiles** | 🔒 Private repository | The instructions, skills, and settings I use to set up Claude Code and Codex on a new machine. |
+| **crisp-memory** | 🔒 Private repository | Project decisions, feedback, open tasks, and handoff notes that help the next session resume work. |
+| **crisp-transcripts** | 🔒 Private encrypted archive | The original conversations, so I can revisit the reasoning behind a decision when the notes aren’t enough. |
+
+<sub>Claude Code · Codex · Node.js · Python · PowerShell · RTK · Headroom</sub>
+
+### 🟦 Mohit Engineering Loop (MEL)
+
+**[Public edition](https://github.com/mohitgargcanada-max/mohit-engineering-loop-public) · 🔒 Private development repository**
+
+I wanted a way to check AI-generated code against what I’d actually asked for. MEL gives small fixes a focused test and review. For higher-risk changes, I use one assistant to review the other’s plan and implementation, with evidence for each requirement. Chase AI’s Claudex Loop inspired the cross-review approach.
+
+<sub>Python · Git · GitHub CLI · Claude Code · Codex · automated testing</sub>
+
+### 🟩 Cloud Orchestrator
+
+🔒 **Private repository** · `cloud-orchestrator`
+
+When I switch machines, I want the same tools and project context without overwriting settings that belong on one machine. I built Cloud Orchestrator to compare setups, coordinate updates and backups, and keep development, staging, and production roles separate.
 
 ## Skills and tools
 
