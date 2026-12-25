@@ -12,7 +12,7 @@
 
 **After an earnings report, what would make me change my mind about an investment?**
 
-I’m building **Aurora Gateway** independently to help me answer that question. I revisit the reasons I invested and look for evidence that challenges them. Quantitative analysis, investment principles and predefined trading rules guide my assessment. AI helps me review the research. I make the decisions.
+I’m building **Aurora Gateway** independently to revisit the reasons I invested and look for evidence that challenges them. [Here’s an example](#how-i-check-ai).
 
 🔒 **Private** · About one million lines of Python, including tests, as of December 2026.
 
@@ -28,7 +28,13 @@ I’m building **Aurora Gateway** independently to help me answer that question.
 
 I break a problem into steps and decide what evidence would convince me each step works. For higher-risk changes, I use Claude Code and Codex to review each other’s work. I check factual claims against the original sources.
 
-Take **WCap Whisper**. When I ask for a pause button, I also specify what the user should get afterwards — one playable video, no footage from the break and a transcript that matches the recording.
+**A company reports strong revenue growth and record earnings. Does that make it a better investment?**
+
+In Aurora Gateway, I ask whether that growth translates into cash flow, whether margins are sustainable, how debt has changed and whether the financial evidence supports management’s explanation.
+
+When building Aurora, I break complex questions into measurable parts, define the financial and business rules, coordinate multiple AI assistants and independently challenge their conclusions.
+
+I use AI to accelerate research, explore alternative explanations and identify inconsistencies. Financial mathematics, investment principles and predefined trading rules guide my decisions.
 
 ## Public projects
 
